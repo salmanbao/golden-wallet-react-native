@@ -4,7 +4,7 @@
   "description": "React Native authentication with the native Touch ID popup.",
   "scripts": {
     "lint": "node_modules/.bin/eslint .",
-    "start": "node_modules/react-native/packager/packager.sh",
+    "start": "node init && node_modules/react-native/packager/packager.sh",
     "test": "npm run lint"
   },
   "main": "index.js",

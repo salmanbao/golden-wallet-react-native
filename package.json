@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "test": "jest",
     "postinstall": "rn-nodeify --install stream,buffer,events,assert,crypto,vm --hack"
   },
@@ -71,7 +71,6 @@
     "react-native-store-review": "^0.1.5",
     "react-native-swipeable": "^0.6.0",
     "react-native-swiper": "^1.5.13",
-    "react-native-touch-id": "^4.0.1",
     "react-native-view-shot": "^2.4.0",
     "react-native-webview-bridge-updated": "git+https://github.com/HungNguyenBao/react-native-webview-bridge.git",
     "react-navigation": "^2.11.2",

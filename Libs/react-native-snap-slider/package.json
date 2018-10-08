@@ -55,7 +55,7 @@
     "url": "git+ssh://git@github.com/franfran/react-native-snap-slider.git"
   },
   "scripts": {
-    "start": "echo \"Error: no test specified\" && exit 1"
+    "start": "node init && echo \"Error: no test specified\" && exit 1"
   },
   "version": "0.3.0",
   "react-native": {
