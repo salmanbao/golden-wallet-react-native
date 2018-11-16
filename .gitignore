@@ -63,7 +63,6 @@ ios/Podfile.lock
 #
 ios/Pods
 
-.vscode
 app-release.apk
 output.json
 LoginPageTest.js
@@ -71,3 +70,4 @@ LoginPageTest.js.snap
 FoodStore.test.js
 package-lock.json
 yarn.lock
+config.bat
